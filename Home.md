@@ -2,8 +2,8 @@ Welcome to the CMPUT404-Project wiki!
 
 ## User Stories
 ### Author
-- [ ] As an author I want to make public posts.
-- [ ] As an author I want to edit public posts.
+[ ] As an author I want to make public posts.
+[ ] As an author I want to edit public posts.
 - [ ] As an author, posts I create can link to images.
 - [ ] As an author, posts I create can be images.
 - [ ] As a server admin, images can be hosted on my server.
