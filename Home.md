@@ -1,5 +1,7 @@
 Welcome to the CMPUT404-Project wiki!
 
+## User Stories
+### Author
 - [ ] As an author I want to make public posts.
 - [ ] As an author I want to edit public posts.
 - [ ] As an author, posts I create can link to images.
@@ -12,8 +14,6 @@ Welcome to the CMPUT404-Project wiki!
 - [ ] As an author, posts I make can be in simple plain text
 - [ ] As an author, posts I make can be in CommonMark
 - [ ] As an author, I want a consistent identity per server
-- [ ] As a server admin, I want to host multiple authors on my server
-- [ ] As a server admin, I want to share public images with users on other servers.
 - [ ] As an author, I want to pull in my github activity to my “stream”
 - [ ] As an author, I want to post posts to my “stream”
 - [ ] As an author, I want to delete my own public posts.
@@ -25,10 +25,6 @@ Welcome to the CMPUT404-Project wiki!
 - [ ] As an author, I want un-befriend local and remote authors
 - [ ] As an author, I want to be able to use my web-browser to manage my profile
 - [ ] As an author, I want to be able to use my web-browser to manage/author my posts
-- [ ] As a server admin, I want to be able add, modify, and remove authors.
-- [ ] As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server
-- [ ] As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
-- [ ] As a server admin, I want a restful interface for most operations
 - [ ] As an author, other authors cannot modify my public post
 - [ ] As an author, other authors cannot modify my shared to friends post.
 - [ ] As an author, I want to comment on posts that I can access
@@ -37,9 +33,16 @@ Welcome to the CMPUT404-Project wiki!
 - [ ] As an author, When I befriend someone (they accept my friend request) I follow them, only when the other author befriends me do I count as a real friend – a bi-directional follow is a true friend.
 - [ ] As an author, I want to know if I have friend requests.
 - [ ] As an author I should be able to browse the public posts of everyone
+- [ ] As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
+### Server Admin
+- [ ] As a server admin, I want to host multiple authors on my server
+- [ ] As a server admin, I want to share public images with users on other servers.
+- [ ] As a server admin, I want to be able add, modify, and remove authors.
+- [ ] As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server
+- [ ] As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
+- [ ] As a server admin, I want a restful interface for most operations
 - [ ] As a server admin, I want to be able to add nodes to share with
 - [ ] As a server admin, I want to be able to remove nodes and stop sharing with them.
 - [ ] As a server admin, I can limit nodes connecting to me via authentication.
 - [ ] As a server admin, node to node connections can be authenticated with HTTP Basic Auth
 - [ ] As a server admin, I can disable the node to node interfaces for connections that are not authenticated!
-- [ ] As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images)
