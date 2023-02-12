@@ -1,5 +1,6 @@
 Welcome to the CMPUT404-Project wiki!
 [CMPUT404-Project Description](https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/project.org)
+
 Miro: https://miro.com/app/board/uXjVPoMnR4U=/#tpicker-content
 
 ## User Stories
