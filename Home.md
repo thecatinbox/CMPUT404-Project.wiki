@@ -2,7 +2,7 @@ Welcome to the CMPUT404-Project wiki!
 
 ## User Stories
 ### Author
-- [X] As an author I want to make public posts.
+- [X] example
 - [ ] As an author I want to make public posts.
 - [ ] As an author I want to edit public posts.
 - [ ] As an author, posts I create can link to images.
