@@ -1,5 +1,7 @@
 Welcome to the CMPUT404-Project wiki!
 
+Miro: https://miro.com/app/board/uXjVPoMnR4U=/#tpicker-content
+
 ## User Stories
 ### Author
 - [X] example
