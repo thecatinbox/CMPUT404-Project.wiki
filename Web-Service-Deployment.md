@@ -14,9 +14,9 @@
 
 - Get all public POSTS: curl -u username1:123 -X GET "https://cmput404-project-data.herokuapp.com/service/posts/" -H "Accept: application/json"
 
-- Get Mari's POSTS: curl -u username1:123 -X GET "https://cmput404-project-data.herokuapp.com/service/authors/18f4722f-cfa4-40ae-a31f-30ef7e36a5ae/posts/" -H "Accept: application/json"
+- Get all Aubrey's POSTS: curl -u username1:123 -X GET "https://cmput404-project-data.herokuapp.com/service/authors/18f4722f-cfa4-40ae-a31f-30ef7e36a5ae/posts/" -H "Accept: application/json"
 
-- Get a single POST of Mari: curl -u username1:123 -X GET "https://cmput404-project-data.herokuapp.com/service/authors/18f4722f-cfa4-40ae-a31f-30ef7e36a5ae/posts/a1acce9d-360b-48d8-ba38-07d96278dcd8/" -H "Accept: application/json"
+- Get a single POST from Aubrey: curl -u username1:123 -X GET "https://cmput404-project-data.herokuapp.com/service/authors/18f4722f-cfa4-40ae-a31f-30ef7e36a5ae/posts/a1acce9d-360b-48d8-ba38-07d96278dcd8/" -H "Accept: application/json"
 
 ## URL to your web service API & documentation
 
