@@ -18,11 +18,11 @@
 
 - Get a single POST from Aubrey: curl -u username1:123 -X GET "https://cmput404-project-data.herokuapp.com/service/authors/18f4722f-cfa4-40ae-a31f-30ef7e36a5ae/posts/a1acce9d-360b-48d8-ba38-07d96278dcd8/" -H "Accept: application/json"
 
-## URL to your web service API & documentation
+## URL to web service API & documentation
 
 - API documentation: https://cmput404-project-data.herokuapp.com/swagger/
 
-## The team(s) that you have coordinated with and their endpoints
+## The team coordinated with and their endpoints
 
 - Team 1: https://p2psd.herokuapp.com/
 
