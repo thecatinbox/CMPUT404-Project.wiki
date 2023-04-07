@@ -6,17 +6,17 @@
 
 ## Valid account credentials for using your application
 
-- Name: Mari, Username: username1, Password: 123 
+- Name: Aubrey, Username: newuser1, Password: 123 
 
-- Name: Omori, Username: username2, Password: 321 
+- Name: Hero, Username: newuser2, Password: 321 
 
 ## Example CURL or HTTPIE command for authenticated get POSTS Get all public 
 
-- POSTS: -X GET 'https://cmput404-project-data.herokuapp.com/server/posts/' -H 'Accept: application/json' 
+- Get all public POSTS: curl -u username1:123 -X GET "https://cmput404-project-data.herokuapp.com/service/posts/" -H "Accept: application/json"
 
-- Get Mari's POSTS: curl -X GET 'https://cmput404-project-data.herokuapp.com/server/authors/4e886755-295b-4a9f-9251-3c71732e9f5e/posts/' -H 'Accept: application/json' 
+- Get Mari's POSTS: curl -u username1:123 -X GET "https://cmput404-project-data.herokuapp.com/service/authors/18f4722f-cfa4-40ae-a31f-30ef7e36a5ae/posts/" -H "Accept: application/json"
 
-- Get a single POST of Mari: curl -X GET 'https://cmput404-project-data.herokuapp.com/server/authors/4e886755-295b-4a9f-9251-3c71732e9f5e/posts/7057c24c-656e-4877-a35c-a750097b1a6e/' -H 'Accept: application/json' 
+- Get a single POST of Mari: curl -u username1:123 -X GET "https://cmput404-project-data.herokuapp.com/service/authors/18f4722f-cfa4-40ae-a31f-30ef7e36a5ae/posts/a1acce9d-360b-48d8-ba38-07d96278dcd8/" -H "Accept: application/json"
 
 ## URL to your web service API & documentation
 
@@ -24,6 +24,8 @@
 
 ## The team(s) that you have coordinated with and their endpoints
 
-- Team 1: https://peer2pressure.herokuapp.com/ 
+- Team 1: https://p2psd.herokuapp.com/
+
+- Team 12: https://social-distribution-app.herokuapp.com/ 
 
 - Team 16: http://sd16-api.herokuapp.com/service/
